@@ -1,0 +1,105 @@
+body,html{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.header{
+    height: 30vh;
+    width: 100%;
+    background-color: white;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.header .header1{
+    height: 100%;
+    width: 40%;
+
+
+    display: flex;
+    justify-content: center;
+    padding-left: 5%;
+    flex-direction: column;
+    
+    
+}
+.header1 .normal{
+    line-height: 5%;
+    font-weight:lighter;
+}
+.bold{
+    font-weight: bold;
+}
+
+.header .header2{
+    height: 100%;
+    width: 20%;
+
+
+  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header .header3{
+    height: 100%;
+    width: 40%;
+   
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+
+.header3 a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 120%;
+}
+
+.header2 .img{
+    
+
+    height: 60%;
+    margin-bottom: 6.5%;
+    z-index: 1;
+}
+.header2 .logo{
+    position: absolute;
+    height: 30%;
+    z-index: 2;
+    
+}
+
+
+.sabores{
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    background-color: white;
+}
+
+.sabores .barrita{
+    position: relative;
+    margin-top: -6%;
+    height: 60%;
+
+    z-index: 1;
+}
+ .costado{
+    height: 100%;
+    width: 40%;
+   
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
