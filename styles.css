@@ -80,10 +80,20 @@ body,html{
 
 .sabores{
     width: 100%;
-    height: 80vh;
+    height: 30vh;
     display: flex;
     justify-content: center;
     background-color: white;
+}
+.sabor{
+    justify-self: center;
+    border: 3px solid #ffff;
+    width: 30vh;
+    border-radius: 3vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
 }
 
 .sabores .barrita{
@@ -102,4 +112,64 @@ body,html{
     justify-content: space-around;
     align-items: center;
     
+}
+
+.saborestitle{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 20vh;
+    width: 100%;
+}
+
+.saborestitle h2{
+    font-weight: bolder;
+    font-size: 5vh;
+}
+
+.sabores2{
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-size: 3vh;
+
+}
+.sabores2 .chocolates{
+    min-height: 60vh;
+    height: fit-content;
+    width: 25%;
+    padding: 1vh;
+    background-color: black;
+    color: white;
+}
+.sabores2 .dulces{
+    min-height: 60vh;
+    height: fit-content;
+    width: 25%;
+    padding: 1vh;
+    background-color: rgb(72, 24, 0);
+    color: white;
+}
+.sabores2 .cremas{
+    min-height: 60vh;
+    height: fit-content;
+    width: 25%;
+    padding: 1vh;
+    background-color: rgb(238, 238, 220);
+    color: rgb(0, 0, 0);
+}
+.sabores2 .frutas{
+    min-height: 60vh;
+    height: fit-content;
+    width: 25%;
+    padding: 1vh;
+    background-color: rgb(237, 236, 236);
+    color: rgb(0, 0, 0);
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 2vh;
 }
